@@ -1,6 +1,6 @@
 
 <details>
-<summary><b>Missing Decals</b></summary>
+<summary><b>Missing Decals (Doesn't include tier decals and universal decals)</b></summary>
 
 
 | Icon | Name | Decals |
