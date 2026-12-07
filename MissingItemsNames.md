@@ -65,11 +65,9 @@
 | Wheel_kitty_02 | PUMA Hex: Infinite
 | Wheel_monster | Beastbox
 | Wheel_msg | Ford Mustang Shelby GT350R RLE
-| Wheel_octopus | Cephalo
 | Wheel_oemplus_inverted | OEM+: Inverted
 | Wheel_offset_tier1 | DYR
 | Wheel_offset_tier3 | DYR II
-| Wheel_proto12psplus | Roulette G+G
 | Wheel_rl01 | Wayfarer
 | Wheel_rl027_radiant | QuarterRoll: Radiant
 | Wheel_rl132 | Rote-R
@@ -86,16 +84,11 @@
 | Wheel_spartan_b | Boba Fett
 | Wheel_spoken_se | High Score: Inverted
 | Wheel_sporty06_se | Sharptooth: Holographic
-| Wheel_spraycan | Savage Spray
-| Wheel_sz | Shazam!
-| Wheel_tank | Enjin
 | Wheel_tensio_se | Kill Screen: Radiant
 | Wheel_tw | TP19
-| Wheel_vega | Block Beat
 | Wheel_vibora_radiant | King Fang: Radiant
 | Wheel_victor_se | Fij-It: Inverted
 | Wheel_viking | Roskilde
-| Wheel_voodoovoo | Poppet
 | Wheel_washingmachine | Spin Cycle
 | Wheel_yeti | Yeti
 
@@ -148,11 +141,6 @@
 | Boost_s8r_2_bsg | Season 8 - Silver
 | Boost_s8r_2_cgc | Season 8 - Champion
 | Boost_s8r_2_dp | Season 8 - Platinum
-| Boost_firemane_tier1 | Super Manga-Bolt I
-| Boost_Firemane_Tier2 | Super Manga-Bolt II
-| Boost_Firemane_Tier3 | Super Manga-Bolt III
-| Boost_blade_tier2 | Slash Beam II
-| Boost_blade_tier3 | Slash Beam III
 | Boost_seasoneleven01 | Season 11 - Bronze
 | Boost_seasoneleven02 | Season 11 - Silver
 | Boost_seasoneleven03 | Season 11 - Gold
@@ -162,13 +150,11 @@
 | Boost_seasoneleven07 | Season 11 - Grand Champion
 | Boost_vt | Voltron
 | Boost_fiber_tier2 | Fiber Optic II
-| Boost_vaporwave | Vaporwave
 | Boost_tw | Streamer
 | Boost_fiber_tier1 | Fiber Optic I
 | Boost_st | Stranger Things
 | Boost_Burnout_Online | Burnout
 | Boost_geotech | HoloData
-| Boost_comet_tier2 | Glimmerslag II
 | Boost_fish | Fish
 | Boost_monsoon | Monsoon
 | Boost_plum_gold | Golden Cosmos
@@ -182,7 +168,6 @@
 | Boost_Animatedlines | Phosphor
 | Boost_sblo | Mood Slime
 | Boost_photon_psplus | Hypernova G1
-| Boost_lava_jet | Lava
 | Boost_spell_streak | Star Princess
 | Boost_stylized_psplus | Polygonal BL
 | Boost_tixy01 | Oxalate
@@ -263,13 +248,11 @@
 | ss_charged_Tier1 | Laser Wave I
 | ss_charged_Tier2 | Laser Wave II
 | ss_charged_Tier3 | Laser Wave III
-| ss_cnsparks | Ruckus
 | ss_blade_tier3 | Hack Swerve III
 | ss_blade_tier1 | Hack Swerve I
 | ss_blade_tier2 | Hack Swerve II
 | ss_tiretracks_tier2 | Rally Tracks II
 | ss_tiretracks_tier1 | Rally Tracks I
-| ss_holidaylights | Xmas Lights
 | ss_geotech | HoloData
 | ss_animesmoke | Righteous Gale
 | ss_2d_smoke | Smokesketch
@@ -282,16 +265,12 @@
 | ss_spell_streak | Star Princess
 | ss_sharkfin | Shark Attack
 | ss_toony_beam | Dream Beam
-| ss_glitchbolt | Broadbolt
-| ss_apexstripes | Rumble Strip
 | ss_tixy01 | Oxalate
 | ss_nct | NASCAR
 | ss_sand | Dust Cloud
 | ss_gbrc | RTV
-| ss_core | Corbital
 | ss_braid | Braided
 | ss_sphexe | Shield Breaker
-| ss_phoenix | Phoenix Fire
 | ss_Krylo | Sprattle
 | ss_singularity | Dimensionator
 | ss_mandalas | Mandala
@@ -300,7 +279,6 @@
 | ss_tornado | Twisted Tornado
 | ss_GreenAir | Aerated
 | ss_toilettepaper | TP
-| ss_bender | Elemental
 | ss_linecolors | Laser-Light
 | ss_bubblegum | Bubble Gum
 | ss_stringyball | Yarnball
