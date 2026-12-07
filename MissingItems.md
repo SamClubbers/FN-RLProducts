@@ -21,7 +21,7 @@
 |<img width="80" height="80" alt="body_beak_tier2_ice_TThumbnail" src="https://github.com/user-attachments/assets/e07dd6f9-fe1f-4d8a-8021-62f289e76b56" />| Emperor II: Frozen | - 8 Decals
 |<img width="80" height="80" alt="Body_Endo_TThumbnail" src="https://github.com/user-attachments/assets/e2c3e4d6-b0f9-40a7-8007-150bd005e137" />| Endo | - 1 Decal
 |<img width="80" height="80" alt="Body_Daggy_TThumbnail" src="https://github.com/user-attachments/assets/65e70cbf-f5ba-4a2b-af93-9e7007ae0bee" />| Fast 4WD | - Carbody<br>- 4 Decals
-|<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/447a6397-8fbd-4250-8414-3a6ab75b3503" />| Fennec | - 7 Decals
+|<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/447a6397-8fbd-4250-8414-3a6ab75b3503" />| Fennec | - 6 Decals
 |<img width="80" height="80" alt="body_elm_TThumbnail" src="https://github.com/user-attachments/assets/dc1a3356-b683-47d0-8855-b4fc1e77766d" />| Ford Mustang Mach-E RLE | - 2 Decals<br>- 1 Wheel
 |<img width="80" height="80" alt="Body_MSG_TThumbnail" src="https://github.com/user-attachments/assets/70fd9a31-d187-4b7a-8c91-b2b034f8c306" />| Ford Mustang Shelby GT350R RLE | - 2 Decals<br> - 1 Wheel
 |<img width="80" height="80" alt="body_cured_TThumbnail" src="https://github.com/user-attachments/assets/d9365968-da59-47f6-a668-a6ed00890910" />| Formula 1 2022 | - 11 Decals
