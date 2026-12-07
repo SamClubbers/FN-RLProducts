@@ -6,7 +6,7 @@
 |<img width="80" height="80" alt="Body_Backfire_TThumbnail" src="https://github.com/user-attachments/assets/c600892f-4c83-4e87-bfd4-4e0e3d194610" />| Backfire | - 1 Decal
 |<img width="80" height="80" alt="Body_Darkcar_TThumbnail" src="https://github.com/user-attachments/assets/b8243e74-8168-4ccb-8f77-ebdc7930e7c1" />| Batmobile (2016) | - 1 Trail
 |<img width="80" height="80" alt="Body_Bone_TThumbnail" src="https://github.com/user-attachments/assets/f20c5323-47fb-4a82-b3bf-56175f1309ad" />| Bone Shaker | - Carbody<br>- 6 Decals
-|<img width="80" height="80" alt="Body_Force_TThumbnail" src="https://github.com/user-attachments/assets/df51e59a-aeee-434f-9aca-944ebd513f93" />| Breakout | - 6 Decals
+|<img width="80" height="80" alt="Body_Force_TThumbnail" src="https://github.com/user-attachments/assets/df51e59a-aeee-434f-9aca-944ebd513f93" />| Breakout | - 8 Decals
 |<img width="80" height="80" alt="Body_CarCar_TThumbnail" src="https://github.com/user-attachments/assets/8c5aa1f1-b869-4f42-9ce2-8aebbb1a38c7" />| Breakout Type-S | - 4 Decals
 |<img width="80" height="80" alt="Body_Trap_TThumbnail" src="https://github.com/user-attachments/assets/85a8ee87-0352-4482-87bc-d107a0a355e2" />| Bumblebee | - Carbody
 |<img width="80" height="80" alt="Body_Durian_tier2_TThumbnail" src="https://github.com/user-attachments/assets/fdf780f1-7c31-475e-9e37-d6a7880a1284" />| Chikara G1 | - 7 Decals
@@ -21,9 +21,9 @@
 |<img width="80" height="80" alt="body_beak_tier2_ice_TThumbnail" src="https://github.com/user-attachments/assets/e07dd6f9-fe1f-4d8a-8021-62f289e76b56" />| Emperor II: Frozen | - 8 Decals
 |<img width="80" height="80" alt="Body_Endo_TThumbnail" src="https://github.com/user-attachments/assets/e2c3e4d6-b0f9-40a7-8007-150bd005e137" />| Endo | - 1 Decal
 |<img width="80" height="80" alt="Body_Daggy_TThumbnail" src="https://github.com/user-attachments/assets/65e70cbf-f5ba-4a2b-af93-9e7007ae0bee" />| Fast 4WD | - Carbody<br>- 4 Decals
-|<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/447a6397-8fbd-4250-8414-3a6ab75b3503" />| Fennec | - 6 Decals
-|<img width="80" height="80" alt="body_elm_TThumbnail" src="https://github.com/user-attachments/assets/dc1a3356-b683-47d0-8855-b4fc1e77766d" />| Ford Mustang Mach-E RLE | - Carbody<br>- 2 Decals<br>- 1 Wheel
-|<img width="80" height="80" alt="Body_MSG_TThumbnail" src="https://github.com/user-attachments/assets/70fd9a31-d187-4b7a-8c91-b2b034f8c306" />| Ford Shelby GT350R RLE | - Carbody<br>- 2 Decals<br> - 1 Wheel
+|<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/447a6397-8fbd-4250-8414-3a6ab75b3503" />| Fennec | - 7 Decals
+|<img width="80" height="80" alt="body_elm_TThumbnail" src="https://github.com/user-attachments/assets/dc1a3356-b683-47d0-8855-b4fc1e77766d" />| Ford Mustang Mach-E RLE | - 2 Decals<br>- 1 Wheel
+|<img width="80" height="80" alt="Body_MSG_TThumbnail" src="https://github.com/user-attachments/assets/70fd9a31-d187-4b7a-8c91-b2b034f8c306" />| Ford Mustang Shelby GT350R RLE | - 2 Decals<br> - 1 Wheel
 |<img width="80" height="80" alt="body_cured_TThumbnail" src="https://github.com/user-attachments/assets/d9365968-da59-47f6-a668-a6ed00890910" />| Formula 1 2022 | - 11 Decals
 |<img width="80" height="80" alt="Body_Doggy_TThumbnail" src="https://github.com/user-attachments/assets/c79aded5-f65d-4926-8d69-92c78ab8e642" />| Gazella GT | - Carbody<br>- 4 Decals
 |<img width="80" height="80" alt="Body_Spark_TThumbnail" src="https://github.com/user-attachments/assets/d0d5a842-27bb-4ca8-913e-57bfb66e61f9" />| Gizmo | - 1 Decals
@@ -33,7 +33,7 @@
 |<img width="80" height="80" alt="Body_Torment_TThumbnail" src="https://github.com/user-attachments/assets/618568bc-f7d0-4e36-8554-5c2d9bcee7e6" />| Hotshot | - 3 Decals
 |<img width="80" height="80" alt="body_lux_TThumbnail" src="https://github.com/user-attachments/assets/95f956dc-4456-4065-b205-b71bb57a02e5" />| Maestro | - Carbody
 |<img width="80" height="80" alt="body_keanu_TThumbnail" src="https://github.com/user-attachments/assets/27c63ba7-d1d2-4e9e-920d-c5af64b51150" />| Mako | - 1 Decal
-|<img width="80" height="80" alt="Body_Marauder_TThumbnail" src="https://github.com/user-attachments/assets/b2b985d9-1254-4f86-86f2-bb022be05275" />| Marauder | - 3 Decals
+|<img width="80" height="80" alt="Body_Marauder_TThumbnail" src="https://github.com/user-attachments/assets/b2b985d9-1254-4f86-86f2-bb022be05275" />| Marauder | - 1 Decal
 |<img width="80" height="80" alt="Body_NeoCar_TThumbnail" src="https://github.com/user-attachments/assets/fc5b8878-0442-495d-9c5b-72f1c4628fd8" />| Masamune | - 3 Decals
 |<img width="80" height="80" alt="Body_Rye_Tier1_TThumbnail" src="https://github.com/user-attachments/assets/7d2864fe-8491-43c8-b537-3ccb70a368eb" />| Maverick | - 1 Decal
 |<img width="80" height="80" alt="Body_Rye_Tier2_TThumbnail" src="https://github.com/user-attachments/assets/8406a961-7ebb-423f-839c-07ff9a87dc12" />| Maverick G1 | - 6 Decals
