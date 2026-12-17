@@ -53,7 +53,6 @@
 | Wheel_hyperlite_se | Hyperlite: Holographic
 | Wheel_kitty_02 | PUMA Hex: Infinite
 | Wheel_monster | Beastbox
-| Wheel_msg | Ford Mustang Shelby GT350R RLE
 | Wheel_oemplus_inverted | OEM+: Inverted
 | Wheel_offset_tier1 | DYR
 | Wheel_offset_tier3 | DYR II
@@ -68,7 +67,6 @@
 | Wheel_robo_infinite | T-I Breaker: Infinite
 | Wheel_s24psplus | Spinner G+G
 | Wheel_screwy | Boss Fight
-| Wheel_soccerball_psp | Cristiano PW
 | Wheel_spartan_a | Nite Owl
 | Wheel_spartan_b | Boba Fett
 | Wheel_spoken_se | High Score: Inverted
