@@ -18,11 +18,11 @@
 |<img width="80" height="80" alt="body_beak_tier2_TThumbnail" src="https://github.com/user-attachments/assets/c59c853c-0e30-4a4e-85e0-26baffd335bb" />| Emperor II | - 8 Decals
 |<img width="80" height="80" alt="body_beak_tier2_fire_TThumbnail" src="https://github.com/user-attachments/assets/5b9121a6-77c0-4517-9ce8-0400678dd5ce" />| Emperor II: Scorched | - 8 Decals
 |<img width="80" height="80" alt="body_beak_tier2_ice_TThumbnail" src="https://github.com/user-attachments/assets/e07dd6f9-fe1f-4d8a-8021-62f289e76b56" />| Emperor II: Frozen | - 8 Decals
-|<img width="80" height="80" alt="Body_Daggy_TThumbnail" src="https://github.com/user-attachments/assets/65e70cbf-f5ba-4a2b-af93-9e7007ae0bee" />| Fast 4WD | - Carbody<br>- 4 Decals
+|<img width="80" height="80" alt="Body_Daggy_TThumbnail" src="https://github.com/user-attachments/assets/65e70cbf-f5ba-4a2b-af93-9e7007ae0bee" />| Fast 4WD | - 4 Decals
 |<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/447a6397-8fbd-4250-8414-3a6ab75b3503" />| Fennec | - 6 Decals
 |<img width="80" height="80" alt="body_elm_TThumbnail" src="https://github.com/user-attachments/assets/dc1a3356-b683-47d0-8855-b4fc1e77766d" />| Ford Mustang Mach-E RLE | - 1 Wheel
 |<img width="80" height="80" alt="body_cured_TThumbnail" src="https://github.com/user-attachments/assets/d9365968-da59-47f6-a668-a6ed00890910" />| Formula 1 2022 | - 11 Decals
-|<img width="80" height="80" alt="Body_Doggy_TThumbnail" src="https://github.com/user-attachments/assets/c79aded5-f65d-4926-8d69-92c78ab8e642" />| Gazella GT | - Carbody<br>- 4 Decals
+|<img width="80" height="80" alt="Body_Doggy_TThumbnail" src="https://github.com/user-attachments/assets/c79aded5-f65d-4926-8d69-92c78ab8e642" />| Gazella GT | - 4 Decals
 |<img width="80" height="80" alt="Body_Spark_TThumbnail" src="https://github.com/user-attachments/assets/d0d5a842-27bb-4ca8-913e-57bfb66e61f9" />| Gizmo | - 1 Decals
 |<img width="80" height="80" alt="body_mango_tier2_TThumbnail" src="https://github.com/user-attachments/assets/6aa4bf5f-7bcb-4a71-8a7c-85b18b5293c2" />| Guardian G1 | - 6 Decals
 |<img width="80" height="80" alt="body_mango_tier3_TThumbnail" src="https://github.com/user-attachments/assets/98cadd7f-b9fc-42d6-ac38-c552e30b890b" />| Guardian GXT | - 6 Decals
@@ -34,10 +34,10 @@
 |<img width="80" height="80" alt="Body_Rye_Tier2_TThumbnail" src="https://github.com/user-attachments/assets/8406a961-7ebb-423f-839c-07ff9a87dc12" />| Maverick G1 | - 6 Decals
 |<img width="80" height="80" alt="body_rye_tier3_TThumbnail" src="https://github.com/user-attachments/assets/2cc633a4-5359-44d9-9c48-0755733db6fc" />| Maverick GXT | - 6 Decals
 |<img width="80" height="80" alt="Body_Vanquish_TThumbnail" src="https://github.com/user-attachments/assets/36b3e030-2388-4803-822d-57a33f18b5e7" />| Merc | - 19 Decals
-|<img width="80" height="80" alt="body_diggy_TThumbnail" src="https://github.com/user-attachments/assets/6b301086-cc34-4bab-ac96-c882eaaa0818" />| MR11 | - Carbody<br>- 4 Decals
+|<img width="80" height="80" alt="body_diggy_TThumbnail" src="https://github.com/user-attachments/assets/6b301086-cc34-4bab-ac96-c882eaaa0818" />| MR11 | - 4 Decals
 |<img width="80" height="80" alt="Body_Melon_Tier_02_TThumbnail" src="https://github.com/user-attachments/assets/2398d8ce-1ca6-4a8d-b8c6-e4577336612e" />| Mudcat G1 | - 7 Decals
 |<img width="80" height="80" alt="Body_Melon_Tier_03_TThumbnail" src="https://github.com/user-attachments/assets/d24ab5ee-2209-4dcc-88c2-64be47fafa5b" />| Mudcat GXT | - 7 Decals
-|<img width="80" height="80" alt="Body_ZMoney_TThumbnail" src="https://github.com/user-attachments/assets/790e3ee8-4402-4c27-8926-d0b7b7bbc302" />| Nemesis | - Carbody<br>- 8 Decals
+|<img width="80" height="80" alt="Body_ZMoney_TThumbnail" src="https://github.com/user-attachments/assets/790e3ee8-4402-4c27-8926-d0b7b7bbc302" />| Nemesis | - 8 Decals
 |<img width="80" height="80" alt="Body_Norton_Tier2_TThumbnail" src="https://github.com/user-attachments/assets/72d7805a-57ba-4c73-87ba-3945cc742511" />| Nexus SC | - 13 Decals
 |<img width="80" height="80" alt="body_Maui_TThumbnail" src="https://github.com/user-attachments/assets/20b81b48-69f7-4ee1-a75f-96a7e05e8ffa" />| Nomad | - 1 Decal
 |<img width="80" height="80" alt="body_Maui_t2_TThumbnail" src="https://github.com/user-attachments/assets/7b7ba40c-8f7c-4882-a143-1ac1540c1075" />| Nomad GXT | - 12 Decals
