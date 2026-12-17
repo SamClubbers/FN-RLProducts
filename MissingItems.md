@@ -53,7 +53,7 @@
 |<img width="80" height="80" alt="Body_Import_TThumbnail" src="https://github.com/user-attachments/assets/2b3adebb-efb2-4810-95f2-96fc6e797f4c" />| Takumi | - 1 Decal
 |<img width="80" height="80" alt="Body_Berry_TThumbnail" src="https://github.com/user-attachments/assets/0d5379e8-b0c0-490a-bd41-420f79393ffb" />| The Dark Knight's Tumbler | - 1 Trail
 |<img width="80" height="80" alt="Body_Cannonboy_TThumbnail" src="https://github.com/user-attachments/assets/4f7da9e5-9d2f-4d91-a373-9aaf2f1a7ef8" />| Triton | - 2 Decals
-|<img width="80" height="80" alt="Body_Scallop_TThumbnail" src="https://github.com/user-attachments/assets/59cfd9b9-1d1b-43b3-8d84-4fe5b0d398b8" />| Twin Mill III | - Carbody<br>- 6 Decals
+|<img width="80" height="80" alt="Body_Scallop_TThumbnail" src="https://github.com/user-attachments/assets/59cfd9b9-1d1b-43b3-8d84-4fe5b0d398b8" />| Twin Mill III | - 6 Decals
 |<img width="80" height="80" alt="body_Raddish_tier2_TThumbnail" src="https://github.com/user-attachments/assets/1870e9bb-921c-41a2-bfd9-bf916d8022a5" />| Tyranno GXT | - 14 Decals
 |<img width="80" height="80" alt="Body_Venom_TThumbnail" src="https://github.com/user-attachments/assets/ce713bb1-88ce-4fee-b2d9-cfd2d5feaae3" />| Venom | - 1 Decal
 |<img width="80" height="80" alt="body_whiplash_TThumbnail" src="https://github.com/user-attachments/assets/b4e6d2ba-d8d7-4504-9a6e-3f4a8796f2b7" />| Whiplash | - Carbody<br>- 4 Decals
