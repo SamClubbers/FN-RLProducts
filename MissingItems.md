@@ -5,25 +5,22 @@
 |<img width="80" height="80" alt="body_enspier_tier3_TThumbnail" src="https://github.com/user-attachments/assets/5b73a448-c4f2-43ac-b534-44cbe497eb74" />| Artemis GXT | - 6 Decals
 |<img width="80" height="80" alt="Body_Backfire_TThumbnail" src="https://github.com/user-attachments/assets/c600892f-4c83-4e87-bfd4-4e0e3d194610" />| Backfire | - 1 Decal
 |<img width="80" height="80" alt="Body_Darkcar_TThumbnail" src="https://github.com/user-attachments/assets/b8243e74-8168-4ccb-8f77-ebdc7930e7c1" />| Batmobile (2016) | - 1 Trail
-|<img width="80" height="80" alt="Body_Bone_TThumbnail" src="https://github.com/user-attachments/assets/f20c5323-47fb-4a82-b3bf-56175f1309ad" />| Bone Shaker | - Carbody<br>- 6 Decals
+|<img width="80" height="80" alt="Body_Bone_TThumbnail" src="https://github.com/user-attachments/assets/f20c5323-47fb-4a82-b3bf-56175f1309ad" />| Bone Shaker | - 6 Decals
 |<img width="80" height="80" alt="Body_Force_TThumbnail" src="https://github.com/user-attachments/assets/df51e59a-aeee-434f-9aca-944ebd513f93" />| Breakout | - 8 Decals
-|<img width="80" height="80" alt="Body_CarCar_TThumbnail" src="https://github.com/user-attachments/assets/8c5aa1f1-b869-4f42-9ce2-8aebbb1a38c7" />| Breakout Type-S | - 4 Decals
+|<img width="80" height="80" alt="Body_CarCar_TThumbnail" src="https://github.com/user-attachments/assets/8c5aa1f1-b869-4f42-9ce2-8aebbb1a38c7" />| Breakout Type-S | - 3 Decals
 |<img width="80" height="80" alt="Body_Trap_TThumbnail" src="https://github.com/user-attachments/assets/85a8ee87-0352-4482-87bc-d107a0a355e2" />| Bumblebee | - Carbody
 |<img width="80" height="80" alt="Body_Durian_tier2_TThumbnail" src="https://github.com/user-attachments/assets/fdf780f1-7c31-475e-9e37-d6a7880a1284" />| Chikara G1 | - 7 Decals
 |<img width="80" height="80" alt="Body_Durian_tier3_TThumbnail" src="https://github.com/user-attachments/assets/19f4a1fc-f360-4763-b538-7dc198e3c17f" />| Chikara GXT | - 7 Decals
 |<img width="80" height="80" alt="Body_Squash_TThumbnail" src="https://github.com/user-attachments/assets/d1aa1557-240f-4da9-abd4-f0343f9ce9a4" />| Cyclone | - 3 Decals
-|<img width="80" height="80" alt="Body_MuscleCar_TThumbnail" src="https://github.com/user-attachments/assets/5c626d08-f7bd-4c3f-95f3-b3bc9168144a" />| Dominus | - 13 Decals
+|<img width="80" height="80" alt="Body_MuscleCar_TThumbnail" src="https://github.com/user-attachments/assets/5c626d08-f7bd-4c3f-95f3-b3bc9168144a" />| Dominus | - 12 Decals
 |<img width="80" height="80" alt="Body_MuscleCar2_TThumbnail" src="https://github.com/user-attachments/assets/d23de0c8-43f0-4bae-b13b-f12c2011cea7" />| Dominus GT | - 2 Decals
 |<img width="80" height="80" alt="body_musclecar_SE_Glow_TThumbnail" src="https://github.com/user-attachments/assets/a1695233-4399-4630-b5f7-1a0a46d2e43c" />| Dominus: Neon Trim | - Carbody
-|<img width="80" height="80" alt="body_beak_tier1_TThumbnail" src="https://github.com/user-attachments/assets/a2d1e12f-4f7e-49bb-8762-4a94f2c19532" />| Emperor | - Carbody
-|<img width="80" height="80" alt="body_beak_tier2_TThumbnail" src="https://github.com/user-attachments/assets/c59c853c-0e30-4a4e-85e0-26baffd335bb" />| Emperor II | - Carbody<br>- 8 Decals
+|<img width="80" height="80" alt="body_beak_tier2_TThumbnail" src="https://github.com/user-attachments/assets/c59c853c-0e30-4a4e-85e0-26baffd335bb" />| Emperor II | - 8 Decals
 |<img width="80" height="80" alt="body_beak_tier2_fire_TThumbnail" src="https://github.com/user-attachments/assets/5b9121a6-77c0-4517-9ce8-0400678dd5ce" />| Emperor II: Scorched | - 8 Decals
 |<img width="80" height="80" alt="body_beak_tier2_ice_TThumbnail" src="https://github.com/user-attachments/assets/e07dd6f9-fe1f-4d8a-8021-62f289e76b56" />| Emperor II: Frozen | - 8 Decals
-|<img width="80" height="80" alt="Body_Endo_TThumbnail" src="https://github.com/user-attachments/assets/e2c3e4d6-b0f9-40a7-8007-150bd005e137" />| Endo | - 1 Decal
 |<img width="80" height="80" alt="Body_Daggy_TThumbnail" src="https://github.com/user-attachments/assets/65e70cbf-f5ba-4a2b-af93-9e7007ae0bee" />| Fast 4WD | - Carbody<br>- 4 Decals
 |<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/447a6397-8fbd-4250-8414-3a6ab75b3503" />| Fennec | - 6 Decals
-|<img width="80" height="80" alt="body_elm_TThumbnail" src="https://github.com/user-attachments/assets/dc1a3356-b683-47d0-8855-b4fc1e77766d" />| Ford Mustang Mach-E RLE | - 2 Decals<br>- 1 Wheel
-|<img width="80" height="80" alt="Body_MSG_TThumbnail" src="https://github.com/user-attachments/assets/70fd9a31-d187-4b7a-8c91-b2b034f8c306" />| Ford Mustang Shelby GT350R RLE | - 2 Decals<br> - 1 Wheel
+|<img width="80" height="80" alt="body_elm_TThumbnail" src="https://github.com/user-attachments/assets/dc1a3356-b683-47d0-8855-b4fc1e77766d" />| Ford Mustang Mach-E RLE | - 1 Wheel
 |<img width="80" height="80" alt="body_cured_TThumbnail" src="https://github.com/user-attachments/assets/d9365968-da59-47f6-a668-a6ed00890910" />| Formula 1 2022 | - 11 Decals
 |<img width="80" height="80" alt="Body_Doggy_TThumbnail" src="https://github.com/user-attachments/assets/c79aded5-f65d-4926-8d69-92c78ab8e642" />| Gazella GT | - Carbody<br>- 4 Decals
 |<img width="80" height="80" alt="Body_Spark_TThumbnail" src="https://github.com/user-attachments/assets/d0d5a842-27bb-4ca8-913e-57bfb66e61f9" />| Gizmo | - 1 Decals
@@ -33,9 +30,7 @@
 |<img width="80" height="80" alt="Body_Torment_TThumbnail" src="https://github.com/user-attachments/assets/618568bc-f7d0-4e36-8554-5c2d9bcee7e6" />| Hotshot | - 3 Decals
 |<img width="80" height="80" alt="body_lux_TThumbnail" src="https://github.com/user-attachments/assets/95f956dc-4456-4065-b205-b71bb57a02e5" />| Maestro | - Carbody
 |<img width="80" height="80" alt="body_keanu_TThumbnail" src="https://github.com/user-attachments/assets/27c63ba7-d1d2-4e9e-920d-c5af64b51150" />| Mako | - 1 Decal
-|<img width="80" height="80" alt="Body_Marauder_TThumbnail" src="https://github.com/user-attachments/assets/b2b985d9-1254-4f86-86f2-bb022be05275" />| Marauder | - 1 Decal
-|<img width="80" height="80" alt="Body_NeoCar_TThumbnail" src="https://github.com/user-attachments/assets/fc5b8878-0442-495d-9c5b-72f1c4628fd8" />| Masamune | - 3 Decals
-|<img width="80" height="80" alt="Body_Rye_Tier1_TThumbnail" src="https://github.com/user-attachments/assets/7d2864fe-8491-43c8-b537-3ccb70a368eb" />| Maverick | - 1 Decal
+|<img width="80" height="80" alt="Body_NeoCar_TThumbnail" src="https://github.com/user-attachments/assets/fc5b8878-0442-495d-9c5b-72f1c4628fd8" />| Masamune | - 2 Decals
 |<img width="80" height="80" alt="Body_Rye_Tier2_TThumbnail" src="https://github.com/user-attachments/assets/8406a961-7ebb-423f-839c-07ff9a87dc12" />| Maverick G1 | - 6 Decals
 |<img width="80" height="80" alt="body_rye_tier3_TThumbnail" src="https://github.com/user-attachments/assets/2cc633a4-5359-44d9-9c48-0755733db6fc" />| Maverick GXT | - 6 Decals
 |<img width="80" height="80" alt="Body_Vanquish_TThumbnail" src="https://github.com/user-attachments/assets/36b3e030-2388-4803-822d-57a33f18b5e7" />| Merc | - 19 Decals
@@ -43,27 +38,22 @@
 |<img width="80" height="80" alt="Body_Melon_Tier_02_TThumbnail" src="https://github.com/user-attachments/assets/2398d8ce-1ca6-4a8d-b8c6-e4577336612e" />| Mudcat G1 | - 7 Decals
 |<img width="80" height="80" alt="Body_Melon_Tier_03_TThumbnail" src="https://github.com/user-attachments/assets/d24ab5ee-2209-4dcc-88c2-64be47fafa5b" />| Mudcat GXT | - 7 Decals
 |<img width="80" height="80" alt="Body_ZMoney_TThumbnail" src="https://github.com/user-attachments/assets/790e3ee8-4402-4c27-8926-d0b7b7bbc302" />| Nemesis | - Carbody<br>- 8 Decals
-|<img width="80" height="80" alt="body_Norton_TThumbnail" src="https://github.com/user-attachments/assets/5d5474a1-49c7-4d02-a604-df58b58b357a" />| Nexus | - 2 Decals
 |<img width="80" height="80" alt="Body_Norton_Tier2_TThumbnail" src="https://github.com/user-attachments/assets/72d7805a-57ba-4c73-87ba-3945cc742511" />| Nexus SC | - 13 Decals
 |<img width="80" height="80" alt="body_Maui_TThumbnail" src="https://github.com/user-attachments/assets/20b81b48-69f7-4ee1-a75f-96a7e05e8ffa" />| Nomad | - 1 Decal
 |<img width="80" height="80" alt="body_Maui_t2_TThumbnail" src="https://github.com/user-attachments/assets/7b7ba40c-8f7c-4882-a143-1ac1540c1075" />| Nomad GXT | - 12 Decals
-|<img width="80" height="80" alt="Body_Octane_TThumbnail" src="https://github.com/user-attachments/assets/63ce5003-26a8-43d9-a187-0b721036bedc" />| Octane | - 18 Decals
-|<img width="80" height="80" alt="Body_O2_TThumbnail" src="https://github.com/user-attachments/assets/e290aeb3-38da-48f8-b5a9-553e2f5e7d77" />| Octane ZSR | - 2 Decals
+|<img width="80" height="80" alt="Body_Octane_TThumbnail" src="https://github.com/user-attachments/assets/63ce5003-26a8-43d9-a187-0b721036bedc" />| Octane | - 14 Decals
 |<img width="80" height="80" alt="Body_Rattrap_Tier2_TThumbnail" src="https://github.com/user-attachments/assets/62dde231-8503-4ebc-92d4-0f351b0e7cb8" />| Outlaw GXT | - 14 Decals
 |<img width="80" height="80" alt="Body_Orion_TThumbnail" src="https://github.com/user-attachments/assets/d686b884-157c-4203-8c7e-c8a7968ec58b" />| Paladin | - 1 Decal
 |<img width="80" height="80" alt="body_Unicorn_Tier1_TThumbnail" src="https://github.com/user-attachments/assets/a71eb598-c2bd-455d-a5f6-56bc31948f33" />| R3MX | - 1 Decal
 |<img width="80" height="80" alt="body_unicorn_tier2_TThumbnail" src="https://github.com/user-attachments/assets/a4f8c735-cb68-43dd-819e-179c415c6365" />| R3MX GXT | - 12 Decals
 |<img width="80" height="80" alt="body_jinn_TThumbnail" src="https://github.com/user-attachments/assets/73a05321-36ce-4784-a0aa-4e277209fb2d" />| Redline | - 1 Decal
-|<img width="80" height="80" alt="Body_Rhino_TThumbnail" src="https://github.com/user-attachments/assets/28443e10-96f2-4fd7-ac9c-6dc6cdd736ef" />| Road Hog | - 1 Decal
-|<img width="80" height="80" alt="Body_Rhino2_TThumbnail" src="https://github.com/user-attachments/assets/c552aaf0-af64-4a14-bde7-98a524ddb503" />| Road Hog XL | - 3 Decals
 |<img width="80" height="80" alt="body_kusanagi_t2_TThumbnail" src="https://github.com/user-attachments/assets/33ec03f9-fc7a-475b-a4bf-10dba3cfd378" />| Ronin G1 | - 6 Decals
 |<img width="80" height="80" alt="Body_Kusanagi_T3_TThumbnail" src="https://github.com/user-attachments/assets/519be659-eaea-48dd-92cb-3b7b931529b8" />| Ronin GXT | - 6 Decals
-|<img width="80" height="80" alt="Body_Scarab_TThumbnail" src="https://github.com/user-attachments/assets/83f28240-9d3b-42bc-9eec-8224c156acce" />| Scarab | - 4 Decals
-|<img width="80" height="80" alt="Body_Import_TThumbnail" src="https://github.com/user-attachments/assets/2b3adebb-efb2-4810-95f2-96fc6e797f4c" />| Takumi | - 2 Decals
+|<img width="80" height="80" alt="Body_Scarab_TThumbnail" src="https://github.com/user-attachments/assets/83f28240-9d3b-42bc-9eec-8224c156acce" />| Scarab | - 1 Decal
+|<img width="80" height="80" alt="Body_Import_TThumbnail" src="https://github.com/user-attachments/assets/2b3adebb-efb2-4810-95f2-96fc6e797f4c" />| Takumi | - 1 Decal
 |<img width="80" height="80" alt="Body_Berry_TThumbnail" src="https://github.com/user-attachments/assets/0d5379e8-b0c0-490a-bd41-420f79393ffb" />| The Dark Knight's Tumbler | - 1 Trail
 |<img width="80" height="80" alt="Body_Cannonboy_TThumbnail" src="https://github.com/user-attachments/assets/4f7da9e5-9d2f-4d91-a373-9aaf2f1a7ef8" />| Triton | - 2 Decals
 |<img width="80" height="80" alt="Body_Scallop_TThumbnail" src="https://github.com/user-attachments/assets/59cfd9b9-1d1b-43b3-8d84-4fe5b0d398b8" />| Twin Mill III | - Carbody<br>- 6 Decals
-|<img width="80" height="80" alt="body_raddish_tier1_TThumbnail" src="https://github.com/user-attachments/assets/f4d63b67-4bf4-4743-b89c-583711f6a6c1" />| Tyranno | - 2 Decals
 |<img width="80" height="80" alt="body_Raddish_tier2_TThumbnail" src="https://github.com/user-attachments/assets/1870e9bb-921c-41a2-bfd9-bf916d8022a5" />| Tyranno GXT | - 14 Decals
 |<img width="80" height="80" alt="Body_Venom_TThumbnail" src="https://github.com/user-attachments/assets/ce713bb1-88ce-4fee-b2d9-cfd2d5feaae3" />| Venom | - 1 Decal
 |<img width="80" height="80" alt="body_whiplash_TThumbnail" src="https://github.com/user-attachments/assets/b4e6d2ba-d8d7-4504-9a6e-3f4a8796f2b7" />| Whiplash | - Carbody<br>- 4 Decals
@@ -115,6 +105,8 @@
 |<img width="80" height="80" alt="body_edison_TThumbnail" src="https://github.com/user-attachments/assets/58ed7355-dd14-4956-89f5-58948cd0e248" />| Dodge Charger Daytona Scat Pack | **Completed!**
 |<img width="80" height="80" alt="body_FancyFlake_TThumbnail" src="https://github.com/user-attachments/assets/0c356c9d-7e64-4d26-ac12-c032de775fa7" />| Dodge Viper GTS-R | **Completed!**
 |<img width="80" height="80" alt="Body_Slime_TThumbnail" src="https://github.com/user-attachments/assets/4547ef87-979e-4454-868f-c38cbb56b70c" />| Ecto-1 | **Completed!**
+|<img width="80" height="80" alt="body_beak_tier1_TThumbnail" src="https://github.com/user-attachments/assets/a2d1e12f-4f7e-49bb-8762-4a94f2c19532" />| Emperor | **Completed**
+|<img width="80" height="80" alt="Body_Endo_TThumbnail" src="https://github.com/user-attachments/assets/e2c3e4d6-b0f9-40a7-8007-150bd005e137" />| Endo | **Completed**
 |<img width="80" height="80" alt="Body_NeoBike_TThumbnail" src="https://github.com/user-attachments/assets/af32320a-fa3d-4af0-9477-27507c217641" />| Esper | **Completed!**
 |<img width="80" height="80" alt="Body_Claw_TThumbnail" src="https://github.com/user-attachments/assets/695be590-ebd7-4bbd-8ac1-a5e7ecd16ca1" />| Fast & Furious Dodge Charger SRT Hellcat | **Completed!**
 |<img width="80" height="80" alt="Body_Challah_TThumbnail" src="https://github.com/user-attachments/assets/4806e901-b67b-484c-8104-1ab41493d4a2" />| Fast & Furious Dodge Charger | **Completed!**
@@ -127,7 +119,8 @@
 |<img width="80" height="80" alt="body_fbrn_TThumbnail" src="https://github.com/user-attachments/assets/6ba62218-686e-46f4-9704-4e549f827f19" />| Ford Bronco Raptor RLE | **Completed!**
 |<img width="80" height="80" alt="Body_DROF_TThumbnail" src="https://github.com/user-attachments/assets/57bc0eed-5a9a-4700-8192-d638dce4a9e5" />| Ford F-150 RLE | **Completed!**
 |<img width="80" height="80" alt="Body_Alokin_TThumbnail" src="https://github.com/user-attachments/assets/029caca7-47ee-4279-9a7c-49c815cc6e80" />| Ford Mustang GTD | **Completed!**
-|<img width="80" height="80" alt="body_magnet_TThumbnail" src="https://github.com/user-attachments/assets/3774cd86-1cab-4d41-97ef-cfcc5b046945" />| Ford Shelby GT500 | **Completed!**
+|<img width="80" height="80" alt="Body_MSG_TThumbnail" src="https://github.com/user-attachments/assets/70fd9a31-d187-4b7a-8c91-b2b034f8c306" />| Ford Mustang Shelby GT350R RLE | **Completed!**
+|<img width="80" height="80" alt="body_magnet_TThumbnail" src="https://github.com/user-attachments/assets/3774cd86-1cab-4d41-97ef-cfcc5b046945" />| Ford Mustang Shelby GT500 | **Completed!**
 |<img width="80" height="80" alt="Body_Fracture_TThumbnail" src="https://github.com/user-attachments/assets/d220122d-1931-4487-9790-9d8067818917" />| Formula 1 2021 | **Completed!**
 |<img width="80" height="80" alt="body_Thrice_TThumbnail" src="https://github.com/user-attachments/assets/0df65c54-f3fe-4954-bb72-d7a55960f89d" />| Fuse | **Completed!**
 |<img width="80" height="80" alt="body_CondorMotor_TThumbnail" src="https://github.com/user-attachments/assets/c981c77a-4876-427f-aab2-9c00419e7529" />| GMC Sierra 2500 AT4X | **Completed!**
@@ -160,8 +153,10 @@
 |<img width="80" height="80" alt="body_HydeT2_TThumbnail" src="https://github.com/user-attachments/assets/33d4b35f-cf25-4989-8241-03da484bc7e9" />| Magnifique GXT | **Completed!**
 |<img width="80" height="80" alt="Body_Maser_TThumbnail" src="https://github.com/user-attachments/assets/db961715-6982-4edd-b9c0-3147efe6c169" />| Mamba | **Completed!**
 |<img width="80" height="80" alt="body_Flatbread_TThumbnail" src="https://github.com/user-attachments/assets/ab66929d-609e-4d2f-800c-179cf1ae51a3" />| Mantis | **Completed!**
+|<img width="80" height="80" alt="Body_Marauder_TThumbnail" src="https://github.com/user-attachments/assets/b2b985d9-1254-4f86-86f2-bb022be05275" />| Marauder | **Completed**
 |<img width="80" height="80" alt="Body_NeptuneShell_TThumbnail" src="https://github.com/user-attachments/assets/6184c911-52fe-4875-8c61-828b1df6c2b0" />| Maserati Stradale | **Completed!**
 |<img width="80" height="80" alt="Body_SuperOmega_TThumbnail" src="https://github.com/user-attachments/assets/e49f5413-77d9-400f-9204-5b9e76a565b4" />| Maven | **Completed!**
+|<img width="80" height="80" alt="Body_Rye_Tier1_TThumbnail" src="https://github.com/user-attachments/assets/7d2864fe-8491-43c8-b537-3ccb70a368eb" />| Maverick | **Completed**
 |<img width="80" height="80" alt="Body_Ron_TThumbnail" src="https://github.com/user-attachments/assets/1bf43993-dda5-4236-bea6-d33716650543" />| McLaren 570S | **Completed!**
 |<img width="80" height="80" alt="Body_Ran_TThumbnail" src="https://github.com/user-attachments/assets/953d1c75-4d01-432c-a69d-efcff7c9a866" />| McLaren 765LT | **Completed!**
 |<img width="80" height="80" alt="body_arrow_TThumbnail" src="https://github.com/user-attachments/assets/44b524e3-250a-4a4d-ad09-a1baa7028036" />| McLaren P1 | **Completed!**
@@ -176,6 +171,7 @@
 |<img width="80" height="80" alt="body_scar_a_TThumbnail" src="https://github.com/user-attachments/assets/19115473-cefe-4357-bec5-6490a55e4536" />| NASCAR NEXT GEN Ford Mustang | **Completed!**
 |<img width="80" height="80" alt="body_scar_c_TThumbnail" src="https://github.com/user-attachments/assets/5853c3b8-6e30-4952-9f07-cd36317a5123" />| NASCAR NEXT GEN Toyota Camry | **Completed!**
 |<img width="80" height="80" alt="Body_Atoyot_TThumbnail" src="https://github.com/user-attachments/assets/48c6ed72-12bc-4ae5-9561-af671867863b" />| NASCAR Toyota Camry | **Completed!**
+|<img width="80" height="80" alt="body_Norton_TThumbnail" src="https://github.com/user-attachments/assets/5d5474a1-49c7-4d02-a604-df58b58b357a" />| Nexus | **Completed**
 |<img width="80" height="80" alt="Body_Retro_TThumbnail" src="https://github.com/user-attachments/assets/1267111f-afd5-4414-982c-ed268b9a780a" />| Nimbus | **Completed!**
 |<img width="80" height="80" alt="Body_ZedThirty_TThumbnail" src="https://github.com/user-attachments/assets/382eadaf-2e20-44b7-ac18-18c5111b3e23" />| Nissan 350z | **Completed!**
 |<img width="80" height="80" alt="body_akuma_T1_TThumbnail" src="https://github.com/user-attachments/assets/36fbe44d-894f-4dc7-b7fd-ab7767ed993d" />| Nissan Fairlady Z | **Completed!**
@@ -184,6 +180,7 @@
 |<img width="80" height="80" alt="Body_Seasalt_T2_TThumbnail" src="https://github.com/user-attachments/assets/1b278dc7-6965-4d24-ab72-52accd4e493c" />| Nissan Silvia RLE | **Completed!**
 |<img width="80" height="80" alt="Body_Nerd_TThumbnail" src="https://github.com/user-attachments/assets/5f5f6a41-4d31-435a-b5fe-3ae315932884" />| Nissan Skyline R32 | **Completed!**
 |<img width="80" height="80" alt="body_sassy_TThumbnail" src="https://github.com/user-attachments/assets/db2cdb8d-8541-4625-af9a-29ac4068cd19" />| Nissan Z Performance | **Completed!**
+|<img width="80" height="80" alt="Body_O2_TThumbnail" src="https://github.com/user-attachments/assets/e290aeb3-38da-48f8-b5a9-553e2f5e7d77" />| Octane ZSR | **Completed**
 |<img width="80" height="80" alt="Body_Rattrap_TThumbnail" src="https://github.com/user-attachments/assets/b68bd510-4798-4d82-902a-34239e24bd30" />| Outlaw | **Completed!**
 |<img width="80" height="80" alt="Body_Lionsmane_TThumbnail" src="https://github.com/user-attachments/assets/4e89126c-bee4-4475-aa06-98847007c28f" />| Patty Wagon | **Completed!**
 |<img width="80" height="80" alt="Body_Shark_TThumbnail" src="https://github.com/user-attachments/assets/bcd981b0-3e37-418c-8a95-e19ef86f78b2" />| Peregrine TT | **Completed!**
@@ -202,6 +199,8 @@
 |<img width="80" height="80" alt="body_zuse_TThumbnail" src="https://github.com/user-attachments/assets/0aa2e33b-baf3-414b-b11f-f713238891de" />| Revolver | **Completed!**
 |<img width="80" height="80" alt="Body_Interceptor_TThumbnail" src="https://github.com/user-attachments/assets/c30c1515-c8aa-4efd-bba7-430242580b1f" />| Ripper | **Completed!**
 |<img width="80" height="80" alt="Body_SheepBolt_TThumbnail" src="https://github.com/user-attachments/assets/9330fd04-5904-46ed-9b7a-3fec93130b07" />| Rivian R1S | **Completed!**
+|<img width="80" height="80" alt="Body_Rhino_TThumbnail" src="https://github.com/user-attachments/assets/28443e10-96f2-4fd7-ac9c-6dc6cdd736ef" />| Road Hog | **Completed**
+|<img width="80" height="80" alt="Body_Rhino2_TThumbnail" src="https://github.com/user-attachments/assets/c552aaf0-af64-4a14-bde7-98a524ddb503" />| Road Hog XL | **Completed**
 |<img width="80" height="80" alt="Body_Kusanagi_T1_TThumbnail" src="https://github.com/user-attachments/assets/c20f975d-7704-4277-91cc-89c14ca77227" />| Ronin | **Completed!**
 |<img width="80" height="80" alt="Body_RyzaRevT1_TThumbnail" src="https://github.com/user-attachments/assets/287014d9-18aa-48d2-838a-93afac9e138f" />| Ryza Trophy | **Completed!**
 |<img width="80" height="80" alt="body_ryzaT2_TThumbnail" src="https://github.com/user-attachments/assets/5bac626f-8320-4386-b2b7-d1b5ce19ef9f" />| Ryza T60 | **Completed!**
@@ -217,6 +216,7 @@
 |<img width="80" height="80" alt="Body_Frog_TThumbnail" src="https://github.com/user-attachments/assets/d395fcb6-d927-4332-9ff1-7ef361aad523" />| Turtle Van | **Completed!**
 |<img width="80" height="80" alt="body_twinzer_TThumbnail" src="https://github.com/user-attachments/assets/4df19f34-50d2-4ae7-8b46-509e844bed77" />| Twinzer | **Completed!**
 |<img width="80" height="80" alt="Body_Brick_TThumbnail" src="https://github.com/user-attachments/assets/2f0e783f-5e1e-416e-a9ea-09df8c110bca" />| Tygris | **Completed!**
+|<img width="80" height="80" alt="body_raddish_tier1_TThumbnail" src="https://github.com/user-attachments/assets/f4d63b67-4bf4-4743-b89c-583711f6a6c1" />| Tyranno | **Completed**
 |<img width="80" height="80" alt="Body_Pickle_TThumbnail" src="https://github.com/user-attachments/assets/6caa0845-8aa1-48f5-8522-aae4ffebfd78" />| Void Burn | **Completed!**
 |<img width="80" height="80" alt="Body_Dub_T1_TThumbnail" src="https://github.com/user-attachments/assets/7e48433f-9c41-4ef6-b024-9b42b4617113" />| Volkswagen Golf GTI | **Completed!**
 |<img width="80" height="80" alt="Body_Dub_T2_TThumbnail" src="https://github.com/user-attachments/assets/6eb47394-ac5b-4d21-ba90-ad1dd5c7a102" />| Volkswagen Golf GTI RLE | **Completed!**
