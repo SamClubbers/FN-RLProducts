@@ -18,7 +18,7 @@
 |<img width="80" height="80" alt="body_beak_tier2_fire_TThumbnail" src="https://github.com/user-attachments/assets/5b9121a6-77c0-4517-9ce8-0400678dd5ce" />| Emperor II: Scorched | - 8 Decals
 |<img width="80" height="80" alt="body_beak_tier2_ice_TThumbnail" src="https://github.com/user-attachments/assets/e07dd6f9-fe1f-4d8a-8021-62f289e76b56" />| Emperor II: Frozen | - 8 Decals
 |<img width="80" height="80" alt="Body_Daggy_TThumbnail" src="https://github.com/user-attachments/assets/65e70cbf-f5ba-4a2b-af93-9e7007ae0bee" />| Fast 4WD | - 4 Decals
-|<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/447a6397-8fbd-4250-8414-3a6ab75b3503" />| Fennec | - 7 Decals
+|<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/447a6397-8fbd-4250-8414-3a6ab75b3503" />| Fennec | - 6 Decals
 |<img width="80" height="80" alt="body_elm_TThumbnail" src="https://github.com/user-attachments/assets/dc1a3356-b683-47d0-8855-b4fc1e77766d" />| Ford Mustang Mach-E RLE | - 1 Wheel
 |<img width="80" height="80" alt="body_cured_TThumbnail" src="https://github.com/user-attachments/assets/d9365968-da59-47f6-a668-a6ed00890910" />| Formula 1 2022 | - 11 Decals
 |<img width="80" height="80" alt="Body_Doggy_TThumbnail" src="https://github.com/user-attachments/assets/c79aded5-f65d-4926-8d69-92c78ab8e642" />| Gazella GT | - 4 Decals
