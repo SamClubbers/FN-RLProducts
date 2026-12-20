@@ -1,6 +1,6 @@
 
 <details>
-<summary><b>Missing Decals (Doesn't include tier decals)</b></summary>
+<summary><b> 134 Missing Decals (Doesn't include tier decals)</b></summary>
 
 
 | Icon | Name | Decals |
@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><b>Missing Universal Decals</b></summary>
+<summary><b>277 Missing Universal Decals</b></summary>
 
 
 | Codename | Name |
@@ -327,7 +327,7 @@
 </details>
 
 <details>
-<summary><b>Missing Wheels</b></summary>
+<summary><b>33 Missing Wheels</b></summary>
 
 
 | Codename | Name |
@@ -370,7 +370,7 @@
 </details>
 
 <details>
-<summary><b>Missing Boosts</b></summary>
+<summary><b>126 Missing Boosts</b></summary>
 
 
 | Codename | Name |
@@ -506,7 +506,7 @@
 </details>
 
 <details>
-<summary><b>Missing Trails</b></summary>
+<summary><b>71 Missing Trails</b></summary>
 
 
 | Codename | Name |
