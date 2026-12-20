@@ -1,14 +1,14 @@
 
 <details>
-<summary><b>Missing Decals (Doesn't include tier decals and universal decals)</b></summary>
+<summary><b>Missing Decals (Doesn't include tier decals)</b></summary>
 
 
 | Icon | Name | Decals |
 |------|------|--------|
 |<img width="80" height="80" alt="body_ODB_TThumbnail" src="https://github.com/user-attachments/assets/5cd0f702-97d9-490e-afd3-5235dd1be1e4" />| **Admiral** | 1 Decal Missing<br>- Scale-Veil |
-|<img width="80" height="80" alt="Body_Backfire_TThumbnail" src="https://github.com/user-attachments/assets/03a556ec-ffd3-4f4e-9481-3982d6b20bcb" />| **Backfire** | 2 Decal Missings<br>- Try-Angles<br>- Cobra |
+|<img width="80" height="80" alt="Body_Backfire_TThumbnail" src="https://github.com/user-attachments/assets/03a556ec-ffd3-4f4e-9481-3982d6b20bcb" />| **Backfire** | 2 Decals Missing<br>- Try-Angles<br>- Cobra |
 |<img width="80" height="80" alt="Body_Bone_TThumbnail" src="https://github.com/user-attachments/assets/490c057c-5c6b-418d-9cbd-a119b26a469f" />| **Bone Shaker** | 6 Decals Missing<br>- Bone Jack<br>- Diablo<br>- Inferno<br>- Pro-Street<br>- Starstruck<br>- Stripes |
-|<img width="80" height="80" alt="Body_Force_TThumbnail" src="https://github.com/user-attachments/assets/b55237de-700e-471b-a5ae-9ff9ecb78686" />| **Breakout** | 8 Decals Missing<br>- Agamid<br>- Heiwa G+G<br>- Loud Lizard<br>- Mystic Sword<br>- Night Terror<br>- Rocketeer<br>- Sharpener<br>- Zombify<br>- Thermal Split |
+|<img width="80" height="80" alt="Body_Force_TThumbnail" src="https://github.com/user-attachments/assets/b55237de-700e-471b-a5ae-9ff9ecb78686" />| **Breakout** | 7 Decals Missing<br>- Heiwa G+G<br>- Loud Lizard<br>- Mystic Sword<br>- Night Terror<br>- Sharpener<br>- Zombify<br>- Thermal Split |
 |<img width="80" height="80" alt="Body_CarCar_TThumbnail" src="https://github.com/user-attachments/assets/a4c26c41-679b-45a5-8f6c-f391e7d4eb07" />| **Breakout Type-S** | 3 Decals Missing<br>- Distortion<br>- Dot Matrix<br>- Snakeskin |
 |<img width="80" height="80" alt="Body_Squash_TThumbnail" src="https://github.com/user-attachments/assets/3a0bcc25-0ca8-4f56-bc5e-448c5e2f43d8" />| **Cyclone** | 3 Decals Missing<br>- Araki<br>- Merc with a Motor<br>- Migraine |
 |<img width="80" height="80" alt="Body_MuscleCar_TThumbnail" src="https://github.com/user-attachments/assets/8207e054-44f1-49ec-b4e5-0d7d8542d7c3" />| **Dominus** | 12 Decals Missing<br>- Brainiac<br>- Buffy Sprite<br>- Creepshow<br>- Futura Diodes<br>- Megafrost (T+O)<br>- Morbius<br>- RLCS 22-23 Spring Major<br>- Snarlic<br>- Splitacular<br>- Suji PK<br>- Venom<br>- Ziggify |
@@ -40,13 +40,299 @@
 </details>
 
 <details>
+<summary><b>Missing Universal Decals</b></summary>
+
+
+| Codename | Name |
+|----------|------|
+| Skin_quantize | 20XX
+| Skin_sutekida | AC Milan (Puma x Off-White) Diavoli
+| Skin_bartees | Affluenter
+| Skin_luminousairplane01 | Air Jordan Joga Sinistro
+| Skin_EQWeather | Aquariel
+| Skin_kars | Autobahn
+| Skin_d4 | Band Battle
+| Skin_blackflag | Battlemender
+| Skin_glassbeach | Beach Bum
+| Skin_sugarnoggin | Bedeviled
+| Skin_darkestthickets | Beem'd Up
+| Skin_Joji | Biolumin
+| Skin_Carnage | Biomass
+| Skin_blocparty | Blockparty
+| Skin_dreamdust | Borealis
+| Skin_UniFrosty01 | Boxing Day
+| Skin_Joy | BPM
+| Skin_operators | Brightlight
+| Skin_Meta | Bubbly
+| Skin_yolatengo | Bustlebee
+| Skin_chevronshuffle | Caution Waves
+| Skin_10x | Cen10ial
+| Skin_OpIvy | CheckedOut
+| Skin_nem | Clownfish
+| Skin_blight | Compound C
+| Skin_cxcx | Constella
+| Skin_autounirainbowtext | Craynbow
+| Skin_broken | Defrag
+| Skin_dbj | Demigodly
+| Skin_geese | Demo Disc
+| Skin_arizonafad | Diamondaze
+| Skin_autodignitas_00 | Dignitas (2025)
+| Skin_Coheed | Discoid
+| Skin_chrome02 | DP RAM
+| Skin_chrome01 | DP Stronger
+| Skin_hallucination | Dreamstate
+| Skin_Requiem | Dune-Sweeper
+| Skin_carnivale | Ebb 'n Flow
+| Skin_carnivale_se | Ebb 'n Flow: Multichrome
+| Skin_Jackie | Ectoplasm
+| Skin_ratcatcher | Edge Limiter
+| Skin_cuttlefish | Efflux
+| Skin_glitch | Encryption
+| Skin_Equalize | EQ-RL
+| Skin_UniS25Falcons | Falcons (Club Champ)
+| Skin_unis25faze | FaZe Clan (Club Champ)
+| Skin_AutoSphereGulp01 | FIFA 2026
+| Skin_NeonNeon | Filiformer
+| Skin_charred | Fire God
+| Skin_fireworks | Fireworks
+| Skin_Fireworks_Holofoil | Fireworks: Multichrome
+| Skin_unisunseteffigylte01 | Five Nights
+| Skin_gellihaha | Fizz Forward
+| Skin_Margarine | Flutterby
+| Skin_margarine_multichrome | Flutterby: Multichrome
+| Skin_cropduster | Formation
+| Skin_raster | Freeplay
+| Skin_opticorangelte01 | Full Hearted
+| Skin_choice | Funk Rock
+| Skin_ogledd | Funkfire
+| Skin_autofuria_00 | Furia (2025)
+| Skin_unis25furia | Furia (Club Champ)
+| Skin_unis25fut | FUT Esports (Club Champ)
+| Skin_Fluffy | Fuzzee
+| Skin_autogeekay_01 | Geekay Esports (2026)
+| Skin_unis25geng | Gen. G (Club Champ)
+| Skin_autogeng_00 | Gen.G (2025)
+| Skin_autogentlemates_00 | Gentle Mates (2025)
+| Skin_UniS25Gentlemates | Gentle Mates (Club Champ)
+| Skin_GToss | Geoded
+| Skin_bubbleblobble | GeoFlow
+| Skin_enzyme | Germophile
+| Skin_daikon02 | Gingerbread House
+| Skin_blessed | Glorifier
+| Skin_goop_psplus | Goop GE
+| Skin_goop_xbg | Goop XS
+| Skin_alwaysoutside | Gridded
+| Skin_nevermind | Grunge'd
+| Skin_hanami | Hanami
+| Skin_sloppyboy | Haphazard
+| Skin_jubbadewot | Happy Medium
+| Skin_kireiumi | Hard Broiled
+| Skin_americanfootball | Hashmark
+| Skin_hoptee | Hawaiian Hopper
+| Skin_nopilgrim | Head Turner
+| Skin_HeartsFlutter | Hearty Party
+| Skin_dekkar | Heat Lightning
+| Skin_nofx | Heavy Metal
+| Skin_skull | Hellfire
+| Skin_redletter | Holopoint
+| Skin_animated_t1 | Hot Air
+| Skin_soulrebellion | Hotstreak
+| Skin_PearlJim | Humid Haze
+| Skin_hypno | Hydro Paint
+| Skin_dogleg | HyperPlaid
+| Skin_scowl | Hypno-Web
+| Skin_JaneSaid | Iced
+| Skin_alienmachine | Intrudium
+| Skin_jpeggy | J-Peggy
+| Skin_autokarminegroup_00 | Karmine Corp (2025)
+| Skin_unis25karminecorp | Karmine Corp (Club Champ)
+| Skin_unis25kcpioneers | KC Pioneers (Club Champ)
+| Skin_plosiv | Kilowut
+| Skin_militariegun | Kinetic Camo
+| Skin_penpal | Knotwork
+| Skin_happon | Kraken
+| Skin_viddave | Krew Loyal
+| Skin_jid | Krew Made
+| Skin_blammo | Lamborghini Beyond
+| Skin_squiddly | Leviathan
+| Skin_lhzz | Lewis Hamilton - Street Legal
+| Skin_decays | Light Rock
+| Skin_alttentacles | Likecraft
+| Skin_autolimitless_00 | Limitless 2025
+| Skin_autoluminosity_00 | Luminosity (2025)
+| Skin_IndigoD | Lunation
+| Skin_sheen | Luster
+| Skin_Sword | Luster Edge
+| Skin_hotlava | Magma
+| Skin_techlines | Mainframe
+| Skin_sugacrown | Majesty
+| Skin_autounimancity_01 | Manchester City (2026)
+| Skin_UniS25ManCity | Manchester City (Club Champ)
+| Skin_turnstile | Meteoroid
+| Skin_turnstile_psplus | Meteoroid BG
+| Skin_mystic | Mystic Mist
+| Skin_Valor | Nergal
+| Skin_gearhead | Nerk Werks
+| Skin_Galacticgate | Neural Network
+| Skin_Frank13 | Neural Shock
+| Skin_atcq | Nice Shot
+| Skin_unis25nip | Ninjas in Pyjamas (Club Champ)
+| Skin_unis25nrg | NRG (Club Champ)
+| Skin_autonrg_00 | NRG Esports (2025)
+| Skin_ochazuke | Ochazuke
+| Skin_Jimbo | Omen
+| Skin_Pixelfire | Parallax
+| Skin_weather | Partly Cloudy
+| Skin_Surfboard | Patchwork
+| Skin_tubepulse | Percussion
+| Skin_uniumbragenesis | Phantom Thieves of Hearts
+| Skin_magdalena | Photochromic
+| Skin_enumclaw | Pixel-Perfect
+| Skin_animated_t12 | Pizza Party
+| Skin_jpeggy2 | PN-OG
+| Skin_unifrosty02 | Polar Tint
+| Skin_zeloop | Producer
+| Skin_superchunk | Psychwave
+| Skin_autopwr_01 | PWR (2026)
+| Skin_wreaper | Reap-Wrap
+| Skin_calexico | Red Forest
+| Skin_energyribbonpsp | ReHacktive G+W
+| Skin_balor | Rippled
+| Skin_orville | RLCS Crystalline
+| Skin_fieldmedic | RLCS London Major 2024
+| Skin_rawly | RLCS Raleigh Major 2025
+| Skin_seasonfifteen_01 | S1 - Bronze
+| Skin_seasonfifteen_06 | S1 - Champion
+| Skin_seasonfifteen_05 | S1 - Diamond
+| Skin_seasonfifteen_03 | S1 - Gold
+| Skin_seasonfifteen_07 | S1 - Grand Champion
+| Skin_seasonfifteen_04 | S1 - Platinum
+| Skin_seasonfifteen_02 | S1 - Silver
+| Skin_seasonfifteen_08 | S1 - Supersonic Legend
+| Skin_metz_01 | S13 - Bronze
+| Skin_metz_06 | S13 - Champion
+| Skin_metz_05 | S13 - Diamond
+| Skin_metz_03 | S13 - Gold
+| Skin_metz_07 | S13 - Grand Champion
+| Skin_metz_04 | S13 - Platinum
+| Skin_metz_02 | S13 - Silver
+| Skin_sr_iver_t1 | S19 - Bronze
+| Skin_sr_iver_t6 | S19 - Champion
+| Skin_sr_iver_t5 | S19 - Diamond
+| Skin_sr_iver_t3 | S19 - Gold
+| Skin_sr_iver_t7 | S19 - Grand Champion
+| Skin_sr_iver_t4 | S19 - Platinum
+| Skin_sr_iver_t2 | S19 - Silver
+| Skin_sr_iver_t8 | S19 - Supersonic Legend
+| Skin_sr_ziggystarfish_t1 | S3 - Bronze
+| Skin_sr_ziggystarfish_t6 | S3 - Champion
+| Skin_sr_ziggystarfish_t5 | S3 - Diamond
+| Skin_sr_ziggystarfish_t3 | S3 - Gold
+| Skin_sr_ziggystarfish_t7 | S3 - Grand Champion
+| Skin_sr_ziggystarfish_t4 | S3 - Platinum
+| Skin_sr_ziggystarfish_t2 | S3 - Silver
+| Skin_sr_ziggystarfish_t8 | S3 - Supersonic Legend
+| Skin_seasonsixteen_01 | S6 - Bronze
+| Skin_seasonsixteen_06 | S6 - Champion
+| Skin_seasonsixteen_05 | S6 - Diamond
+| Skin_seasonsixteen_03 | S6 - Gold
+| Skin_seasonsixteen_07 | S6 - Grand Champion
+| Skin_seasonsixteen_04 | S6 - Platinum
+| Skin_seasonsixteen_02 | S6 - Silver
+| Skin_seasonsixteen_08 | S6 - Supersonic Legend
+| Skin_marbled | Satiness
+| Skin_mikrob | Savvy Sway
+| Skin_circlej | Sci-Tek
+| Skin_sneakerP | Scn-Ln
+| Skin_seasontwelve | Season 12 - Bronze
+| Skin_skin_seasontwelve06 | Season 12 - Champion
+| Skin_seasontwelve05 | Season 12 - Diamond
+| Skin_seasontwelve03 | Season 12 - Gold
+| Skin_skin_seasontwelve07 | Season 12 - Grand Champion
+| Skin_seasontwelve04 | Season 12 - Platinum
+| Skin_seasontwelve02 | Season 12 - Silver
+| Skin_mustardwave | Serrated Flow
+| Skin_RainyPeaks | Sharpstorm
+| Skin_triangleflip | Shield Glitch
+| Skin_triangleflip_psplus | Shield Glitch Plus
+| Skin_strokes_manga | Shodo
+| Skin_unis25shopifyrebellion | Shopify Rebellion (Club Champ)
+| Skin_oubliette2 | Shot Caller
+| Skin_strokes | Show-Cal
+| Skin_majormuscle | Sidestrike
+| Skin_diespitz | Sinew
+| Skin_cheekface | Skulking Scale
+| Skin_animated_p7 | Skullker
+| Skin_Slipstream | Slipstream
+| Skin_squishy | Slurpee
+| Skin_BeachSlang | Smokescreen
+| Skin_infinityknives | SnowGlow
+| Skin_snowflake | Snowstorm
+| Skin_autospacestationgaming_00 | Spacestation Gaming (2025)
+| Skin_autospacestationgaming_01 | Spacestation Gaming (2026)
+| Skin_Youken | Spectre
+| Skin_SpeedyOrtiz | Speeder Meter
+| Skin_spiders | Spider Boogie
+| Skin_ghost | Spiritry
+| Skin_btspill | Splashpad
+| Skin_spoon | Spotdrop
+| Skin_animated_p14 | StarCar
+| Skin_vorelli | Steambeam
+| Skin_omega | Stipple Gait
+| Skin_streakwave | Streak Wave
+| Skin_streamexing | Streamix
+| Skin_PaintedShut | Stride Tide
+| Skin_ganser | Sugar High
+| Skin_sunsetR | Sunsetter
+| Skin_automvp01 | Sweet Sweep
+| Skin_sincereengineer | SYNgineer
+| Skin_autobds_00 | Team BDS (2025)
+| Skin_autofalcon_00 | Team Falcons (2025)
+| Skin_autofalcons_01 | Team Falcons (2026)
+| Skin_autovitality_00 | Team Vitality (2025)
+| Skin_unis25vitality | Team Vitality (Club Champ)
+| Skin_bishop | Techstyle
+| Skin_hotchip | Thawed
+| Skin_trianglerotate | Three-play
+| Skin_thattamari | Tiger Torrent
+| Skin_toratora | Tora
+| Skin_polygrid | Trigon
+| Skin_crookedf | Tripped Up
+| Skin_autotsm_00 | TSM (2025)
+| Skin_autotwistedminds_01 | Twisted Minds (2026)
+| Skin_UniS25TwistedMinds | Twisted Minds (Club Champ)
+| Skin_daikon01 | Ugly Sweater
+| Skin_prunejuice | Undergrowth
+| Skin_decveau01 | Vapor Web
+| Skin_decveau02 | Venerate
+| Skin_vstaples | Vextor
+| Skin_vile | Viled
+| Skin_lilsims | Virtuality
+| Skin_autovirtuspro_01 | Virtus.pro (2026)
+| Skin_elevatormusic | Vistatic
+| Skin_Blueprint | W.I.P.
+| Skin_WeekendWaves | Wacky Taffy
+| Skin_GalacticWave | Warp Wave
+| Skin_rug | Wild Trip
+| Skin_unis25wildcard | Wildcard (Club Champ)
+| Skin_hypertoxic | WildEye
+| Skin_holidaylights | Xmas Lights
+| Skin_devo | YaddaYadda
+| Skin_sliver | Z-Current
+| Skin_sabcab | Zagamuffin
+| Skin_zomba | Zomba
+| Skin_ToroMoi | ZonTron
+
+
+</details>
+
+<details>
 <summary><b>Missing Wheels</b></summary>
 
 
 | Codename | Name |
 |----------|------|
 | Wheel_aperture | Shutterbug
-| Wheel_atomic_t2_se | Backlity
 | Wheel_atomizer_psp | Nucleon Clutch (R+T)
 | Wheel_belt | Drive Belt
 | Wheel_elm | Ford Mustang Mach-E RLE
@@ -78,6 +364,7 @@
 | Wheel_viking | Roskilde
 | Wheel_washingmachine | Spin Cycle
 | Wheel_yeti | Yeti
+| Wheel_bluesteel_SE_Inverted_PA | Dimonix: Inverted
 
 
 </details>
@@ -170,7 +457,6 @@
 | Boost_trafficcones | Pylon
 | Boost_unicorn | Funfetti
 | Boost_ninjastar_psplus | Ninja Star BL
-| Boost_techy_xbb | Virtual Wave
 | Boost_inky | Phase-R
 | Boost_Spirits | Spirits
 | Boost_toonflame | Hazy Flame
@@ -211,6 +497,10 @@
 | Boost_firelines_psplus | Comet BG
 | Boost_digitaltrace_psplus | Tri-oomph (R+T)
 | Boost_abstractfire_psplus | Fractal Fire PW
+| Boost_paralyzingfear_psplus | Dark Fire G+G
+| Boost_turbotechnopsp | Spriteful G+W
+| Boost_S25FrostyFest01 | Boreal Frost
+| Boost_s25frostyfest01rg | Yuletide Frost
 
 
 </details>
@@ -291,6 +581,7 @@
 | ss_fish | Fish
 | ss_rapid_rush | Battlebout
 | ss_pearldream | Clam Jam
+| ss_slimefire | Slimefire
 
 
-</details>
+</details
