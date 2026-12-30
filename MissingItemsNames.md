@@ -1,6 +1,6 @@
 
 <details>
-<summary><b> 134 Missing Decals (Doesn't include tier decals)</b></summary>
+<summary><b> 135 Missing Decals (Doesn't include tier decals)</b></summary>
 
 
 | Icon | Name | Decals |
@@ -13,7 +13,7 @@
 |<img width="80" height="80" alt="Body_Squash_TThumbnail" src="https://github.com/user-attachments/assets/3a0bcc25-0ca8-4f56-bc5e-448c5e2f43d8" />| **Cyclone** | 3 Decals Missing<br>- Araki<br>- Merc with a Motor<br>- Migraine |
 |<img width="80" height="80" alt="Body_MuscleCar_TThumbnail" src="https://github.com/user-attachments/assets/8207e054-44f1-49ec-b4e5-0d7d8542d7c3" />| **Dominus** | 12 Decals Missing<br>- Brainiac<br>- Buffy Sprite<br>- Creepshow<br>- Futura Diodes<br>- Megafrost (T+O)<br>- Morbius<br>- RLCS 22-23 Spring Major<br>- Snarlic<br>- Splitacular<br>- Suji PK<br>- Venom<br>- Ziggify |
 |<img width="80" height="80" alt="Body_Daggy_TThumbnail" src="https://github.com/user-attachments/assets/e3ea67c9-6441-4a74-a06c-53e39e0ccabb" />| **Fast 4WD** | 4 Decals Missing<br>- 50th Anniversary<br>- Diecast<br>- Hot Wheels Race Team<br>- Sleek |
-|<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/4ed527ae-06aa-41a6-91e7-d3142c4aebd0" />| **Fennec** | 6 Decals Missing<br>- Rough Stock<br>- Darth Vader<br>- Guild<br>- Nitty-Gritty<br>- Scream<br>- Spider-Man Symbiote Suit |
+|<img width="80" height="80" alt="Body_Grain_TThumbnail" src="https://github.com/user-attachments/assets/4ed527ae-06aa-41a6-91e7-d3142c4aebd0" />| **Fennec** | 8 Decals Missing<br>- Rough Stock<br>- Darth Vader<br>- Guild<br>- Nitty-Gritty<br>- Scream<br>- Spider-Man Symbiote Suit<br>- hololive: Usada Pekora<br>- hololive: Shirakami Fubuki |
 |<img width="80" height="80" alt="body_cured_TThumbnail" src="https://github.com/user-attachments/assets/174ace73-a491-4fed-bccd-c37441224602" />| **Formula 1 2022** | 11 Decals Missing<br>- Alfa Romeo 2022<br>- AlphaTauri 2022<br>- Alpine 2022<br>- Aston Martin 2022<br>- Ferrari 2022<br>- Haas 2022<br>- McLaren 2022<br>- Mercedes 2022<br>- Red Bull 2022<br>- Williams 2022<br>- McLaren Miami 2022 |
 |<img width="80" height="80" alt="Body_Doggy_TThumbnail" src="https://github.com/user-attachments/assets/29c15b2a-b539-4484-a6e4-6a4ad7c25622" />| **Gazella GT** | 4 Decals Missing<br>- 50th Anniversary<br>- Diecast<br>- Hot Wheels Race Team<br>- Sleek |
 |<img width="80" height="80" alt="Body_Spark_TThumbnail" src="https://github.com/user-attachments/assets/ce96ab88-8a98-4df1-ae23-5a35318a7e1c" />| **Gizmo** | 1 Decal Missing<br>- Dragon Boss |
