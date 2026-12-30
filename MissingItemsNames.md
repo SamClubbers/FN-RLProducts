@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><b>277 Missing Universal Decals</b></summary>
+<summary><b>279 Missing Universal Decals</b></summary>
 
 
 | Codename | Name |
@@ -69,6 +69,7 @@
 | Skin_10x | Cen10ial
 | Skin_OpIvy | CheckedOut
 | Skin_nem | Clownfish
+| Skin_silversun | CleanFade
 | Skin_blight | Compound C
 | Skin_cxcx | Constella
 | Skin_autounirainbowtext | Craynbow
@@ -293,6 +294,7 @@
 | Skin_unis25vitality | Team Vitality (Club Champ)
 | Skin_bishop | Techstyle
 | Skin_hotchip | Thawed
+| Skin_UniSierraMediumLTE01 | The One Ring
 | Skin_trianglerotate | Three-play
 | Skin_thattamari | Tiger Torrent
 | Skin_toratora | Tora
