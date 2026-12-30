@@ -329,7 +329,7 @@
 </details>
 
 <details>
-<summary><b>33 Missing Wheels</b></summary>
+<summary><b>32 Missing Wheels</b></summary>
 
 
 | Codename | Name |
@@ -366,7 +366,6 @@
 | Wheel_viking | Roskilde
 | Wheel_washingmachine | Spin Cycle
 | Wheel_yeti | Yeti
-| Wheel_bluesteel_SE_Inverted_PA | Dimonix: Inverted
 
 
 </details>
