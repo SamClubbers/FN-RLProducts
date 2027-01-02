@@ -1,7 +1,7 @@
 ## RL Cars Not Yet in FN
 
 - This is a list tracking every car that hasn’t yet transferred from Rocket League to Fortnite
-- There are currently 82 cars that have not transferred yet (60, excluding tier variants)
+- There are currently 81 cars that have not transferred yet (59, excluding tier variants)
 
 
 <details>
@@ -17,7 +17,6 @@
 |<img width="80" height="80" alt="body_pete_TThumbnail" src="https://github.com/user-attachments/assets/4f5401f5-578e-408e-ad0c-c45dd313c54b" />| Fast & Furious Mazda RX-7 | Body_Pete
 |<img width="80" height="80" alt="Body_Daggy_TThumbnail" src="https://github.com/user-attachments/assets/60560bbf-06e6-4efb-9c0a-7ed015f735fc" />| Fast 4WD | Body_Daggy
 |<img width="80" height="80" alt="body_elm_TThumbnail" src="https://github.com/user-attachments/assets/3dc6b32e-f3c0-41fa-ba82-4d96946ef416" />| Ford Mustang Mach-E RLE | Body_ELM
-|<img width="80" height="80" alt="Body_MSG_TThumbnail" src="https://github.com/user-attachments/assets/376a99ec-9270-4687-8f6b-f3e7bd3840e1" />| Ford Shelby GT350 | Body_MSG
 |<img width="80" height="80" alt="Body_Fracture_TThumbnail" src="https://github.com/user-attachments/assets/954456b7-fa04-4ae1-87df-03bc89281732" />| Formula 1 2021 | Body_Fracture
 |<img width="80" height="80" alt="body_cured_TThumbnail" src="https://github.com/user-attachments/assets/5dee87b8-c39e-4dd9-b7eb-bb542009acca" />| Formula 1 2022 | Body_Cured
 |<img width="80" height="80" alt="Body_Doggy_TThumbnail" src="https://github.com/user-attachments/assets/44c585b3-4708-455e-89d2-c74d8138fae2" />| Gazella GT | Body_Doggy
